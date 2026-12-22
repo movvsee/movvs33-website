@@ -1,13 +1,17 @@
-MOVVS33 AdSense preparation
+MOVVS33 AdSense and launch checklist
 
-1. Upload index.html, about.html, contact.html, privacy.html, terms.html, robots.txt and sitemap.xml.
+Website structure
+1. Publish the homepage, shared stylesheet (assets/site.css), About, Contact, Gaming Guides, all guide articles, Privacy Policy and Terms.
 2. Keep the existing assets/logo.png and assets/favicon.png.
-3. Confirm https://movvs33.com/ loads over HTTPS.
-4. Confirm every footer policy link works.
-5. In Google Search Console, submit https://movvs33.com/sitemap.xml and request indexing for the new pages.
-6. Apply for AdSense using https://movvs33.com/.
-7. After Google gives you the AdSense verification/ad code, place Google's exact code in the <head> as instructed. Do not invent a publisher ID or ads.txt entry.
-8. After approval/setup, add ads.txt using the exact line Google provides in AdSense.
-9. For visitors in regions where Google's consent requirements apply, configure a Google-certified CMP through AdSense before serving personalized ads.
+3. Confirm https://movvs33.com/ loads over HTTPS and that the navigation and every footer/policy link work on mobile and desktop.
+4. Keep original, useful gaming content current. Do not add copied articles, fake reviews, keyword stuffing or artificial traffic.
 
-Do not add fake articles, copied text, keyword stuffing, fake reviews, or fake traffic to make the site look larger. Keep the content original and accurate.
+AdSense
+5. The existing AdSense loader uses publisher ID ca-pub-1992843727528896. Do not add a duplicate loader or replace the ID unless Google instructs you to.
+6. Keep ads.txt at https://movvs33.com/ads.txt with the exact seller line supplied by AdSense. The current repository entry is already present; verify it against the AdSense account if Google reports an issue.
+7. A redesign does not guarantee approval. Review AdSense programme policies, site behaviour, content quality and consent requirements before applying or requesting another review.
+8. For visitors in regions where Google's consent requirements apply, configure a Google-certified CMP through AdSense before serving personalized advertising.
+
+Search and maintenance
+9. In Google Search Console, submit https://movvs33.com/sitemap.xml and request indexing for important updated pages.
+10. Check mobile usability, page speed, broken links and Search Console coverage after deployment.
